@@ -58,7 +58,7 @@ The `tools/` folder has the Python scripts used to build and test the patches (r
 
 ## Credits
 
-- **NeonStreetlight**: concept, hardware testing
+- **NeonParallax**: concept, hardware testing
 - Made with the help of **Claude** (Anthropic): disassembly, patches, test tools
 - *The Legend of Zelda Redux*: ShadowOne333 and contributors
 - MMC5 documentation: [NESdev Wiki](https://www.nesdev.org/wiki/MMC5)
