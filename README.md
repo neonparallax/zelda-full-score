@@ -30,7 +30,7 @@ The ROM needs its 16-byte iNES header (any iNES or NES 2.0 header works; the pat
 
 ### Redux addendum
 
-Build Redux 3.3.3 as usual (`Zelda1_Redux.bps` on the US PRG0 ROM), then apply the addendum like any other Redux optional patch. The order doesn't matter. It was checked against all 34 Redux 3.3.3 optional patches, including the audio options: none of them touch the code the addendum changes.
+Build Redux 3.3.3 as usual (`Zelda1_Redux.bps` on the US PRG0 ROM), then apply the addendum like any other Redux optional patch. The order doesn't matter. It works with all 34 Redux 3.3.3 optional patches, including the audio options: none of them touch the code the addendum changes.
 
 ## What changed
 
@@ -48,17 +48,13 @@ The moved effects need **MMC5 expansion audio**: Mesen, FCEUX, Nestopia and simi
 
 The Redux addendum also needs MMC5 with 32 KB of CHR-RAM for Redux's animated tiles. If a system provides less, Redux's own startup check turns the animation off and the game still plays.
 
-## Testing
-
-- **Lockstep:** the original and patched game run side by side on an emulated 6502 with identical input. Graphics writes, bank switching, sound writes and save data (and, for Redux, all 32 KB of graphics RAM) are identical across tens of thousands of frames of play.
-- **Effect matrix:** every square-channel effect played over every song (including Redux's dungeon themes and audio options). The music is identical to the song with no effect, and each effect is identical to the original's.
-- **Real hardware:** Analogue Nt Mini Noir (jailbreak): vanilla patch, gameplay, saves and audio. MMC5 squares play at the same level as the NES squares. Redux addendum: played through Level 1 including the boss; music uninterrupted throughout.
+## Build and tools
 
 The `tools/` folder has the Python scripts used to build and test the patches (require `pip install py65`). They read ROMs you supply; none are included.
 
 ## Credits
 
-- **NeonParallax**: concept, hardware testing
+- **Neon Parallax**: concept, hardware testing
 - Made with the help of **Claude** (Anthropic): disassembly, patches, test tools
 - *The Legend of Zelda Redux*: ShadowOne333 and contributors
 - MMC5 documentation: [NESdev Wiki](https://www.nesdev.org/wiki/MMC5)
